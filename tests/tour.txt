@@ -1,0 +1,42 @@
+# HOME 8 ENV 4 LFO 5 EDIT 6 GLO 7 SEQ 11 ARP 10 SEL 3 PLAY 12 FX 2 REC 13 SAVE 9; enc 0 SELECT 1 ALG 2-5 KNOB 6 PRESETS
+700 shot
+2550 shot
+2800 shot
+3000 keys 0x400
+3400 shot
+3500 keys 0
+3600 enc 0 -1
+3650 enc 1 2
+5000 keys 0x20000
+5400 shot
+5500 keys 0
+5600 btn 5
+5700 enc 0 6
+5750 enc 1 -2
+7000 keys 0x80
+7300 shot
+7400 keys 0
+7500 btn 5
+7550 enc 0 -5
+8000 btn 11
+8100 enc 1 3
+8200 enc 0 4
+8500 shot
+8600 btn 12
+10500 shot
+14000 shot
+16300 enc 3 2
+18000 shot
+20000 btn 12
+20100 enc 3 -2
+20200 btn 10
+20300 btn 12
+22700 shot
+23000 btn 12
+23100 btn 6
+24000 shot
+25000 btn 7
+25200 shot
+25300 btn 8
+26000 shot
+26500 end

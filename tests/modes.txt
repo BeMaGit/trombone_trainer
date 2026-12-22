@@ -1,0 +1,65 @@
+# SELECT 0 ALG 1; positions of Ode: keys from F2 (41)
+2700 btn 11
+2800 enc 1 3
+2900 enc 0 4
+3000 btn 3
+3100 shot
+3200 btn 3
+3300 btn 3
+3400 btn 12
+3900 shot
+# wait mode in Bb: D4 D4 Es4 F4 -> keys base 41: 21 21 22 24
+4000 keys 0x200000
+4200 keys 0
+4300 keys 0x200000
+4500 keys 0
+4600 keys 0x10
+4800 keys 0
+4900 keys 0x400000
+5200 shot
+5300 keys 0
+5400 btn 12
+# play along, two right one wrong; 100 bpm = 600 ms a beat, count-in 2400
+5500 btn 3
+5600 btn 3
+5700 btn 12
+6900 shot
+8110 keys 0x200000
+8400 keys 0
+8700 keys 0x200000
+8900 keys 0
+9310 keys 0x4
+9500 keys 0
+10800 shot
+48000 shot
+48200 btn 4
+48300 enc 1 2
+48400 enc 0 12
+48500 btn 3
+50000 shot
+52500 btn 7
+52600 enc 0 1
+52700 enc 1 1
+52800 enc 0 1
+52900 enc 1 1
+53000 shot
+53100 btn 4
+53200 keys 0x1
+53500 shot
+53600 keys 0
+53700 btn 8
+53800 enc 0 5
+53900 btn 3
+54100 shot
+54300 btn 3
+54500 shot
+54600 btn 3
+54800 shot
+55000 btn 6
+55500 btn 5
+57500 keys 0x80
+57700 keys 0
+58000 shot
+61000 enc 0 2
+62800 shot
+63500 end
