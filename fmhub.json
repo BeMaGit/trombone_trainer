@@ -1,0 +1,9 @@
+{
+  "what": "A practice partner for trombone players: pick a key and its notes light up, see every note in the slide position chart and on the staff, with German and English names. 38 scrolling etudes, a metronome, a drone and a quiz for positions, note reading and ear training.",
+  "author": "BeMaGit",
+  "kinds": ["other"],
+  "devices": ["m-vave-fm-1"],
+  "image": "docs/card.png",
+  "color": "#FFC02A",
+  "sounds": "none – all synthesised"
+}

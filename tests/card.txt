@@ -1,0 +1,6 @@
+# the hub card's picture (docs/card.png): slide table, B flat major, English names, one key held
+700 btn 5
+8000 keys 0x400
+8600 shot
+8700 keys 0
+8800 end

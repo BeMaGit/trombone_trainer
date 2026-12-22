@@ -57,6 +57,8 @@ Sprache, Bass-/Tenor-/Altschlüssel, Quartventil, Stimmung 430–450 Hz (Vorgabe
 
 ## Installieren
 
+Kennung des Pakets: `FM-1_74244100` (Version 1.0). Projekte, Klänge und Samples anderer Firmwares kann der Trombone Trainer nicht lesen.
+
 Auf eigenes Risiko. Vorher ein Backup des FM-1 machen.
 
     pip install mido python-rtmidi

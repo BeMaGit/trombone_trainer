@@ -24,11 +24,11 @@ import sys
 p = sys.argv[1]
 s = open(p).read()
 for old, new in [
-    ('"fm1": "FM-1_99"', '"fm1": "FM-1_96"'),            # identity FM-1_96N (99N is Dinghy's)
+    ('"fm1": "FM-1_99"', '"fm1": "FM-1_7424410"'),       # identity FM-1_74244 + 1 0 N for version 1.N (the block 74244xxx is ours)
     ('DATA_FAMILY = "DINGHY"', 'DATA_FAMILY = "TROMBON"'),
     ('SCREEN_NAME = "DINGHY"', 'SCREEN_NAME = "TROMBONE"'),
     ('SCREEN_COLOUR = 0xB47F', 'SCREEN_COLOUR = 0xFE05'),  # gold
-    ('PRODUCT = "FM-1_990"', 'PRODUCT = "FM-1_960"'),
+    ('PRODUCT = "FM-1_990"', 'PRODUCT = "FM-1_74244100"'),
     ('name = f"dinghy{suffix}.fwsc"', 'name = f"trombone-trainer{suffix}.fwsc"'),
     ('name = f"dinghy-{a.release}{suffix}.fwsc"', 'name = f"trombone-trainer-{a.release}{suffix}.fwsc"'),
 ]:
